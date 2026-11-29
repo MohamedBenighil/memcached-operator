@@ -33,7 +33,12 @@ type MemcachedSpec struct {
 
 	// foo is an example field of Memcached. Edit memcached_types.go to remove/update
 	// +optional
-	Foo *string `json:"foo,omitempty"`
+	// Foo *string `json:"foo,omitempty"`
+    // +kubebuilder:validation:Minimum=1
+    // +kubebuilder:validation:Maximum=3
+    // +kubebuilder:validation:ExclusiveMaximum=false
+    // +optional
+    Size *int32 `json:"size,omitempty"`
 }
 
 // MemcachedStatus defines the observed state of Memcached.
