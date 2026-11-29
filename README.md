@@ -19,3 +19,11 @@ make generate
 # make manifests to generate the CRD manifests under config/crd/bases and a sample for it under config/samples
 make manifests
 ```
+
+# Sample of custom resources
+```
+# edit config/samples/cache_v1alpha1_memcached.yaml to add
+spec:
+  # TODO(user): Add fields here
+  size: 1
+```
